@@ -1,5 +1,87 @@
 [
  {
+  "data": "2026-11-29T22:49:53-03:00",
+  "tipo": "PNCP e notícias (semanal)",
+  "status": "Parcial",
+  "janela": "2026-11-23 a 2026-11-29",
+  "resumo": "440 itens de edital, 210 contratos e 21 notícias novas; 783 oportunidades com proposta aberta (TO 30, RR 0, AL 0, RS 61, RO 17, PR 82, SC 69, SP 70, RJ 26, MG 401, ES 9, MS 18)",
+  "observacoes": "Revisão manual: removidas 87 linhas de itens de edital (30 compras ou consertos de material, equipamento e insumos cirúrgicos; 15 COMPREV, agente de integração de estágio, cartões, consignado e seguro; 12 laudos e projetos de engenharia, imóvel, AVCB, ar-condicionado e proteção radiológica; 7 medicina do trabalho, exames admissionais/demissionais e inspeção de saúde de servidor; 6 residência terapêutica, CAPS AD e internação por dependência química; 2 laboratório; 3 sem objeto médico identificável; 12 outros objetos não médicos, como consultoria tributária, hospedagem, sistema de escala, Aldir Blanc, palestra, eventos, conselho tutelar, leilão de imóvel, calibração e campeonato de futebol), 62 contratos (17 compras de material e insumos; 11 credenciados de psicologia, fonoaudiologia, equoterapia, estomaterapia ou sem especialidade médica identificável, a maioria de Toledo/PR; 5 dependência química e residência terapêutica; 4 empresas de enfermagem; 3 laboratórios; 1 odontologia (único de RR); 1 plano de saúde da Unimed; 1 inspeção médica de servidor; 19 objetos não médicos como COMPREV, estágio, Correios, funerária, publicidade, shows, laudos de engenharia e hidrológico, ar-condicionado e eventos), 13 notícias (5 sobre a saúde de Bolsonaro e exames de Lula; 2 pautas nacionais sem recorte estadual; 1 de outro estado (DF); 1 veterinária; 3 crimes e acidente; 1 marketing) e 101 oportunidades (23 compras de material e equipamento; 12 enfermagem e técnicos de radiologia; 12 outros objetos não médicos; 11 instituições financeiras, consignado, cartões, seguros e planos de saúde; 10 engenharia, laudos de imóveis e proteção radiológica; 8 dependência química, residência terapêutica e CAPS AD; 7 agente de integração de estágio; 7 medicina e segurança do trabalho; 6 fonoaudiologia, nutrição, serviço social, estomaterapia e terapias multiprofissionais; 3 laboratório; 2 odontologia). Termos acrescentados à lista EXCLUI. Notícias de RS e ES não foram coletadas nesta rodada (Google Notícias respondeu 503).",
+  "por_estado": {
+   "to": {
+    "novos_valores": 36,
+    "novos_contratos": 0,
+    "novas_noticias": 7,
+    "oportunidades_abertas": 30
+   },
+   "rr": {
+    "novos_valores": 0,
+    "novos_contratos": 0,
+    "novas_noticias": 2,
+    "oportunidades_abertas": 0
+   },
+   "al": {
+    "novos_valores": 0,
+    "novos_contratos": 0,
+    "novas_noticias": 1,
+    "oportunidades_abertas": 0
+   },
+   "rs": {
+    "novos_valores": 33,
+    "novos_contratos": 14,
+    "novas_noticias": 0,
+    "oportunidades_abertas": 61
+   },
+   "ro": {
+    "novos_valores": 7,
+    "novos_contratos": 3,
+    "novas_noticias": 0,
+    "oportunidades_abertas": 17
+   },
+   "pr": {
+    "novos_valores": 72,
+    "novos_contratos": 81,
+    "novas_noticias": 2,
+    "oportunidades_abertas": 82
+   },
+   "sc": {
+    "novos_valores": 82,
+    "novos_contratos": 6,
+    "novas_noticias": 1,
+    "oportunidades_abertas": 69
+   },
+   "sp": {
+    "novos_valores": 78,
+    "novos_contratos": 27,
+    "novas_noticias": 2,
+    "oportunidades_abertas": 70
+   },
+   "rj": {
+    "novos_valores": 14,
+    "novos_contratos": 6,
+    "novas_noticias": 1,
+    "oportunidades_abertas": 26
+   },
+   "mg": {
+    "novos_valores": 91,
+    "novos_contratos": 66,
+    "novas_noticias": 2,
+    "oportunidades_abertas": 401
+   },
+   "es": {
+    "novos_valores": 11,
+    "novos_contratos": 1,
+    "novas_noticias": 0,
+    "oportunidades_abertas": 9
+   },
+   "ms": {
+    "novos_valores": 16,
+    "novos_contratos": 6,
+    "novas_noticias": 3,
+    "oportunidades_abertas": 18
+   }
+  }
+ },
+ {
   "data": "2026-11-22T22:19:10-03:00",
   "tipo": "PNCP e notícias (semanal)",
   "status": "Concluída",
