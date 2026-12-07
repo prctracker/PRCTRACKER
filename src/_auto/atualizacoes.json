@@ -1,5 +1,87 @@
 [
  {
+  "data": "2026-12-07T01:25:04-03:00",
+  "tipo": "PNCP e notícias (semanal)",
+  "status": "Concluída",
+  "janela": "2026-11-30 a 2026-12-06",
+  "resumo": "388 itens de edital, 303 contratos e 16 notícias novas; 784 oportunidades com proposta aberta (TO 28, RR 0, AL 0, RS 63, RO 18, PR 87, SC 72, SP 73, RJ 25, MG 393, ES 8, MS 17)",
+  "observacoes": "Revisão manual: removidas 79 linhas de itens de edital (19 material, equipamento e insumos; 15 engenharia, laudos de imóveis e estruturas, obras e mobiliário; 11 outros objetos não médicos (comunicação, impressão, certificados digitais, agendamento, plataforma digital, organização de concurso, extintores); 7 odontologia; 6 medicina do trabalho, laudos de insalubridade, NR-1 e junta médica de servidor; 6 acolhimento familiar, residência terapêutica e internação compulsória; 5 sem objeto médico identificável; 4 seguros, plano de saúde e cartões; 3 laboratório e análises ambientais; 1 enfermagem; 2 itens isolados de médico do trabalho e técnico de radiologia), 68 contratos (21 compras de material, medicamentos, mobiliário, impressos e equipamentos; 21 outros objetos não médicos (consultoria, eventos, coffee break, palestra, controle de pragas, auditoria de contas, central de compras, processo seletivo, inventário patrimonial, clube de benefícios); 15 engenharia, laudos de imóveis, estruturas, AVCB, obras e projetos; 3 medicina e segurança do trabalho e NR-1; 3 credenciados de Toledo/PR sem especialidade médica identificável ou de psicologia; 2 laboratório; 2 internação psiquiátrica judicial e residência inclusiva; 1 enfermagem), 13 notícias (4 pautas nacionais sem recorte estadual; 3 de outros estados ou com estado trocado, como Procape/PE, UPAs de Palmas marcadas como RS e Conselho de Saúde do DF; 2 publicidade e marketing; 1 futebol; 1 programa de TV; 1 Gaza; 1 acidente de trânsito) e 86 oportunidades (19 compras de material, equipamento e insumos; 18 técnicos de radiologia, enfermagem, serviço social, nutrição e fonoaudiologia; 3 odontologia; 9 medicina e segurança do trabalho e avaliação de servidor em estágio probatório; 12 planos de saúde, seguros, consignado e cartões; 8 engenharia, laudos de imóveis e jardins, obras e estudos de viabilidade; 4 dependência química e internação compulsória; 3 laboratório e análises ambientais; 10 outros objetos não médicos (sistema de escala, impressão, certificados digitais, consultoria jurídica, leilão de imóvel, OS de educação, conselho tutelar, clube de benefícios do CRM)). Termos acrescentados à lista EXCLUI (família acolhedora, coffee break, cirurgião-dentista, pulseira de identificação, AVCB, controle de pragas, receituário, internação compulsória, insalubridade, riscos psicossociais, campeonato, carrinho postural, máscara descartável, tapete higiênico). Oportunidades: a primeira coleta parou em MG, ES e MS porque o PNCP respondeu 503 por cerca de 1h30 na madrugada de 07/12; a segunda tentativa, após a volta do PNCP, completou todos os estados sem erros.",
+  "por_estado": {
+   "to": {
+    "novos_valores": 10,
+    "novos_contratos": 3,
+    "novas_noticias": 0,
+    "oportunidades_abertas": 28
+   },
+   "rr": {
+    "novos_valores": 0,
+    "novos_contratos": 0,
+    "novas_noticias": 0,
+    "oportunidades_abertas": 0
+   },
+   "al": {
+    "novos_valores": 1,
+    "novos_contratos": 0,
+    "novas_noticias": 0,
+    "oportunidades_abertas": 0
+   },
+   "rs": {
+    "novos_valores": 19,
+    "novos_contratos": 11,
+    "novas_noticias": 6,
+    "oportunidades_abertas": 63
+   },
+   "ro": {
+    "novos_valores": 13,
+    "novos_contratos": 1,
+    "novas_noticias": 0,
+    "oportunidades_abertas": 18
+   },
+   "pr": {
+    "novos_valores": 61,
+    "novos_contratos": 154,
+    "novas_noticias": 0,
+    "oportunidades_abertas": 87
+   },
+   "sc": {
+    "novos_valores": 61,
+    "novos_contratos": 21,
+    "novas_noticias": 0,
+    "oportunidades_abertas": 72
+   },
+   "sp": {
+    "novos_valores": 108,
+    "novos_contratos": 33,
+    "novas_noticias": 1,
+    "oportunidades_abertas": 73
+   },
+   "rj": {
+    "novos_valores": 14,
+    "novos_contratos": 3,
+    "novas_noticias": 6,
+    "oportunidades_abertas": 25
+   },
+   "mg": {
+    "novos_valores": 80,
+    "novos_contratos": 60,
+    "novas_noticias": 0,
+    "oportunidades_abertas": 393
+   },
+   "es": {
+    "novos_valores": 9,
+    "novos_contratos": 2,
+    "novas_noticias": 0,
+    "oportunidades_abertas": 8
+   },
+   "ms": {
+    "novos_valores": 12,
+    "novos_contratos": 15,
+    "novas_noticias": 3,
+    "oportunidades_abertas": 17
+   }
+  }
+ },
+ {
   "data": "2026-11-29T22:49:53-03:00",
   "tipo": "PNCP e notícias (semanal)",
   "status": "Parcial",
