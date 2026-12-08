@@ -1,0 +1,14 @@
+{
+  "description": "Não localizado: não há rubrica de plantão extra de médicos acessível; a tabela traz só uma linha de Não localizado, com o motivo e a fonte.",
+  "fixed": true,
+  "source": {
+    "format": "json",
+    "kind": "file",
+    "name": "plantoes.json"
+  },
+  "title": "Plantões extras pagos pelo Estado",
+  "updated": {
+    "at": "2026-12-08T18:00:00-03:00",
+    "by": "Claude"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "description": "Remuneração do médico efetivo do Estado (Lei nº 8.542/2026), seleções da Prefeitura de Manaus, concurso da Ebserh no HUGV, seleção da AgSUS e bolsas do Mais Médicos, com link para a fonte de cada linha.",
+  "fixed": true,
+  "source": {
+    "format": "json",
+    "kind": "file",
+    "name": "salarios.json"
+  },
+  "title": "Salários de referência",
+  "updated": {
+    "at": "2026-12-08T18:00:00-03:00",
+    "by": "Claude"
+  }
+}

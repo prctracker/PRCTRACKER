@@ -1,0 +1,14 @@
+{
+  "description": "Não localizado: os plantões da rede estadual são comprados de cooperativas e empresas médicas e a folha nominal não pôde ser baixada; a tabela traz só uma linha de Não localizado, com o motivo e a fonte.",
+  "fixed": true,
+  "source": {
+    "format": "json",
+    "kind": "file",
+    "name": "gasto.json"
+  },
+  "title": "Gasto do Estado com plantões e folha",
+  "updated": {
+    "at": "2026-12-08T18:00:00-03:00",
+    "by": "Claude"
+  }
+}

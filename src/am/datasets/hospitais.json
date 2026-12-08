@@ -1,0 +1,14 @@
+{
+  "description": "Hospitais, prontos-socorros, SPAs, UPAs, prontos atendimentos e unidades mistas ativos no CNES (consulta em 08/12/2026), com médicos (CBO 225 e 2231) por tipo de vínculo, vínculo intermediado e mantenedor; residentes incluídos.",
+  "fixed": true,
+  "source": {
+    "format": "json",
+    "kind": "file",
+    "name": "hospitais.json"
+  },
+  "title": "Hospitais, UPAs e corpo médico",
+  "updated": {
+    "at": "2026-12-08T18:00:00-03:00",
+    "by": "Claude"
+  }
+}

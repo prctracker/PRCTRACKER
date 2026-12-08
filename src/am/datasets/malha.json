@@ -1,0 +1,14 @@
+{
+  "description": "Contornos dos 62 municípios do Amazonas (malha municipal IBGE, API de malhas v3), simplificados para desenhar o mapa.",
+  "fixed": true,
+  "source": {
+    "format": "json",
+    "kind": "file",
+    "name": "malha.json"
+  },
+  "title": "Contornos dos municípios",
+  "updated": {
+    "at": "2026-12-08T18:00:00-03:00",
+    "by": "Claude"
+  }
+}

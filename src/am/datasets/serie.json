@@ -1,0 +1,14 @@
+{
+  "description": "Médicos com vínculo ativo no CNES no estado do Amazonas, competência de setembro de cada ano (TabNet Recursos Humanos).",
+  "fixed": true,
+  "source": {
+    "format": "json",
+    "kind": "file",
+    "name": "serie.json"
+  },
+  "title": "Evolução dos médicos no CNES",
+  "updated": {
+    "at": "2026-12-08T18:00:00-03:00",
+    "by": "Claude"
+  }
+}

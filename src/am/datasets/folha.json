@@ -1,0 +1,14 @@
+{
+  "description": "Não localizado: a folha nominal do Poder Executivo (transparencia.am.gov.br) não pôde ser baixada; a tabela traz só uma linha de Não localizado, com o motivo e a fonte.",
+  "fixed": true,
+  "source": {
+    "format": "json",
+    "kind": "file",
+    "name": "folha.json"
+  },
+  "title": "Folha de médicos do Estado",
+  "updated": {
+    "at": "2026-12-08T18:00:00-03:00",
+    "by": "Claude"
+  }
+}

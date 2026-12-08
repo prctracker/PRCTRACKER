@@ -1,0 +1,14 @@
+{
+  "description": "Números pontuais do IBGE, CNES, ANS, Ministério da Saúde, SEFAZ-AM, PNCP e reportagens: população, vínculos na rede estadual, cooperados, planos de saúde, Mais Médicos, residentes, atrasos de pagamento e pagamentos a empresas médicas, cada um com data e fonte.",
+  "fixed": true,
+  "source": {
+    "format": "json",
+    "kind": "file",
+    "name": "indicadores.json"
+  },
+  "title": "Indicadores pontuais",
+  "updated": {
+    "at": "2026-12-08T18:00:00-03:00",
+    "by": "Claude"
+  }
+}

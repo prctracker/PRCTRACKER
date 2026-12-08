@@ -1,0 +1,14 @@
+{
+  "description": "Reportagens e publicações de 2026 sobre atrasos de pagamento a cooperativas e empresas médicas, plantões, Mais Médicos e seleções no Amazonas, resumidas por Claude, com link para cada uma.",
+  "fixed": true,
+  "source": {
+    "format": "json",
+    "kind": "file",
+    "name": "noticias.json"
+  },
+  "title": "Notícias",
+  "updated": {
+    "at": "2026-12-08T18:00:00-03:00",
+    "by": "Claude"
+  }
+}
