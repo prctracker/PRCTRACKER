@@ -1,5 +1,93 @@
 [
  {
+  "data": "2026-12-13T22:14:10-03:00",
+  "tipo": "PNCP e notícias (semanal)",
+  "status": "Parcial",
+  "janela": "2026-12-07 a 2026-12-13",
+  "resumo": "379 itens de edital, 241 contratos e 22 notícias novas; 787 oportunidades com proposta aberta (TO 27, RR 0, AL 0, RS 68, RO 19, PR 85, SC 68, SP 70, RJ 22, MG 396, ES 10, MS 16, AM 6)",
+  "observacoes": "Notícias de AL não coletadas nesta rodada (HTTP 429, excesso de requisições no buscador de notícias). Revisão manual: removidas 70 linhas de itens de edital (21 material, equipamento e insumos; 21 outros objetos não médicos (hospedagem de idosos, licenciamento ambiental, telefonia, palestra, taxa de consórcio, plataforma de licitações, auditoria de contas, estrutura do Carnaval, seguro predial, desentupimento, estágio, recepção, serviços bancários, motorista, laudo agronômico, assessoria de ICMS, climatização); 10 perícias e laudos não médicos e laudos técnicos de condições de trabalho; 8 medicina do trabalho, junta médica e perícia previdenciária de servidor; 4 sem objeto médico identificável; 2 gestão por OS da Rede de Atenção Psicossocial; 2 reabilitação física e exame BERA/otoneurológico; 1 enfermagem; 1 odontologia), 81 contratos (40 compras de material, medicamentos, impressos, equipamentos e manutenção; 9 outros objetos não médicos (consultoria tributária, arrecadação, software, taxa de consórcio, comunicação de dados, evento, estágio, folha de pagamento, telecomunicações); 6 engenharia e laudos técnicos; 6 medicina do trabalho, junta médica de servidor e laudos periciais da Marinha; 5 odontologia e radiologia odontológica; 4 laboratório; 3 fisioterapia; 3 internação psiquiátrica; 3 credenciados do CISCOPAR (Toledo/PR) sem especialidade médica identificável; 1 técnico em radiologia; 1 contrato anulado (Foz do Iguaçu/PR, marcado NULO no PNCP)), 15 notícias (7 de outros estados ou com estado trocado, como Bahia, Maranhão, DF, UPAs do Rio e de Palmas marcadas como RS e Amazonas marcado como RJ; 3 pautas nacionais sem recorte estadual; 2 negócios e mercado privado; 1 gestão de custos de plano privado; 1 escola de preparação para os EUA; 1 caso policial) e 85 oportunidades (17 técnicos de radiologia, enfermagem, serviço social, nutrição, fonoaudiologia, estomaterapia e equipe multiprofissional; 15 compras de material, equipamento, insumos e medicamentos; 13 medicina e segurança do trabalho, perícia de servidor e avaliação de estágio probatório; 12 planos de saúde, cartões, consignado e benefícios; 9 engenharia, laudos de imóveis, poda, obras, estudos de viabilidade e leilão de imóvel; 9 outros objetos não médicos (sistema de escala, impressão de imagens, certificados digitais, consultoria jurídica, OS de educação, assessoria de ICMS, hospedagem de idosos, exame BERA/otoneurológico); 5 dependência química, internação psiquiátrica e OS da Rede de Atenção Psicossocial; 3 laboratório e análises ambientais; 2 odontologia e cirurgia bucomaxilofacial). Termos acrescentados à lista EXCLUI: materiais médicos/cirúrgicos/ortopédicos, fio cirúrgico, junta médica, serviços bancários, folha de pagamento, impressão e encadernação, programas de estágio, perícia/laudo/avaliação genérica, laudo arbóreo, desentupimento, radiografias odontológicas.",
+  "por_estado": {
+   "to": {
+    "novos_valores": 1,
+    "novos_contratos": 8,
+    "novas_noticias": 2,
+    "oportunidades_abertas": 27
+   },
+   "rr": {
+    "novos_valores": 0,
+    "novos_contratos": 0,
+    "novas_noticias": 0,
+    "oportunidades_abertas": 0
+   },
+   "al": {
+    "novos_valores": 0,
+    "novos_contratos": 0,
+    "novas_noticias": 0,
+    "oportunidades_abertas": 0
+   },
+   "rs": {
+    "novos_valores": 29,
+    "novos_contratos": 12,
+    "novas_noticias": 7,
+    "oportunidades_abertas": 68
+   },
+   "ro": {
+    "novos_valores": 10,
+    "novos_contratos": 10,
+    "novas_noticias": 0,
+    "oportunidades_abertas": 19
+   },
+   "pr": {
+    "novos_valores": 49,
+    "novos_contratos": 66,
+    "novas_noticias": 1,
+    "oportunidades_abertas": 85
+   },
+   "sc": {
+    "novos_valores": 43,
+    "novos_contratos": 43,
+    "novas_noticias": 0,
+    "oportunidades_abertas": 68
+   },
+   "sp": {
+    "novos_valores": 84,
+    "novos_contratos": 19,
+    "novas_noticias": 0,
+    "oportunidades_abertas": 70
+   },
+   "rj": {
+    "novos_valores": 4,
+    "novos_contratos": 2,
+    "novas_noticias": 7,
+    "oportunidades_abertas": 22
+   },
+   "mg": {
+    "novos_valores": 104,
+    "novos_contratos": 76,
+    "novas_noticias": 0,
+    "oportunidades_abertas": 396
+   },
+   "es": {
+    "novos_valores": 19,
+    "novos_contratos": 3,
+    "novas_noticias": 0,
+    "oportunidades_abertas": 10
+   },
+   "ms": {
+    "novos_valores": 21,
+    "novos_contratos": 1,
+    "novas_noticias": 3,
+    "oportunidades_abertas": 16
+   },
+   "am": {
+    "novos_valores": 15,
+    "novos_contratos": 1,
+    "novas_noticias": 2,
+    "oportunidades_abertas": 6
+   }
+  }
+ },
+ {
   "data": "2026-12-07T01:25:04-03:00",
   "tipo": "PNCP e notícias (semanal)",
   "status": "Concluída",
