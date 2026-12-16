@@ -1,5 +1,5 @@
 {
-  "description": "Hospitais, UPAs, prontos atendimentos, prontos socorros e unidades mistas ativos no CNES (consulta em 16/11/2026), com médicos (CBO 225 e 2231) por tipo de vínculo, vínculo intermediado e mantenedor; residentes incluídos.",
+  "description": "Hospitais, UPAs, prontos atendimentos, prontos socorros e unidades mistas ativos no CNES (consulta em 15/12/2026), com médicos (CBO 225 e 2231) por tipo de vínculo, vínculo intermediado e mantenedor; residentes incluídos.",
   "fixed": true,
   "source": {
     "format": "json",
@@ -8,7 +8,7 @@
   },
   "title": "Médicos por hospital e UPA",
   "updated": {
-    "at": "2026-11-16T18:00:00-03:00",
-    "by": "Claude"
+    "at": "2026-12-15T22:04:39-03:00",
+    "by": "Atualização automática mensal"
   }
 }
