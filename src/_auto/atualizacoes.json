@@ -1,5 +1,93 @@
 [
  {
+  "data": "2026-12-20T22:16:24-03:00",
+  "tipo": "PNCP e notícias (semanal)",
+  "status": "Concluída",
+  "janela": "2026-12-14 a 2026-12-20",
+  "resumo": "379 itens de edital, 301 contratos e 22 notícias novas; 773 oportunidades com proposta aberta (TO 29, RR 0, AL 0, RS 67, RO 21, PR 80, SC 61, SP 68, RJ 20, MG 394, ES 10, MS 17, AM 6)",
+  "observacoes": "Revisão manual: removidas 76 linhas de itens de edital (12 material, equipamento e insumos; 12 obras, engenharia e laudos técnicos; 8 técnico em radiologia; 6 enfermagem; 8 medicina do trabalho, junta médica e perícia previdenciária de servidor; 14 outros objetos não médicos; 2 internação psiquiátrica; 3 neuropsicologia, reabilitação e radiografia odontológica; 1 laboratório; 4 sem objeto médico identificável; 6 nome completo de paciente no texto), 55 contratos (23 material, equipamento, móveis e insumos; 11 outros objetos não médicos; 3 obras, manutenção e laudos técnicos; 4 técnico em radiologia; 5 medicina do trabalho, junta médica e perícia de servidor ou trabalhista; 3 odontologia, fisioterapia e fonoaudiologia; 1 laboratório; 1 internação psiquiátrica; 1 plano de saúde de empregados; 2 sem objeto médico identificável; 1 nome completo de paciente no texto), 36 notícias (9 outros estados ou estado trocado; 11 pautas nacionais sem recorte estadual; 7 cursos de medicina; 9 negócios, polícia, esporte e outros assuntos) e 78 oportunidades (14 material, equipamento e insumos; 15 enfermagem, técnico em radiologia e serviço social; 11 medicina e segurança do trabalho, perícia de servidor e estágio probatório; 12 obras, engenharia, laudos técnicos e de imóveis, poda; 10 outros objetos não médicos; 5 planos de saúde e cartão de benefícios; 6 dependência química, internação compulsória e OS da rede psicossocial; 2 odontologia; 3 fonoaudiologia e terapias multiprofissionais). Os itens \"Radiologia Geral\" de São José dos Pinhais/PR foram conferidos no PNCP: são de técnico em radiologia. As linhas com nome completo de paciente são de serviço médico e foram retiradas por privacidade; os documentos continuam no PNCP. Termos acrescentados à lista EXCLUI: laudos ambientais, de árvores e de acessibilidade, segurança e medicina do trabalho, credenciamento só de técnicos ou tecnólogos em radiologia, materiais e implantes cirúrgicos, microscópio, assinaturas de revistas, turismo, audiovisual, estacionamento, Poupatempo e outsourcing de impressão.",
+  "por_estado": {
+   "to": {
+    "novos_valores": 25,
+    "novos_contratos": 0,
+    "novas_noticias": 1,
+    "oportunidades_abertas": 29
+   },
+   "rr": {
+    "novos_valores": 0,
+    "novos_contratos": 0,
+    "novas_noticias": 0,
+    "oportunidades_abertas": 0
+   },
+   "al": {
+    "novos_valores": 0,
+    "novos_contratos": 0,
+    "novas_noticias": 0,
+    "oportunidades_abertas": 0
+   },
+   "rs": {
+    "novos_valores": 31,
+    "novos_contratos": 8,
+    "novas_noticias": 7,
+    "oportunidades_abertas": 67
+   },
+   "ro": {
+    "novos_valores": 26,
+    "novos_contratos": 9,
+    "novas_noticias": 1,
+    "oportunidades_abertas": 21
+   },
+   "pr": {
+    "novos_valores": 75,
+    "novos_contratos": 119,
+    "novas_noticias": 1,
+    "oportunidades_abertas": 80
+   },
+   "sc": {
+    "novos_valores": 48,
+    "novos_contratos": 15,
+    "novas_noticias": 0,
+    "oportunidades_abertas": 61
+   },
+   "sp": {
+    "novos_valores": 67,
+    "novos_contratos": 28,
+    "novas_noticias": 1,
+    "oportunidades_abertas": 68
+   },
+   "rj": {
+    "novos_valores": 1,
+    "novos_contratos": 0,
+    "novas_noticias": 6,
+    "oportunidades_abertas": 20
+   },
+   "mg": {
+    "novos_valores": 82,
+    "novos_contratos": 95,
+    "novas_noticias": 1,
+    "oportunidades_abertas": 394
+   },
+   "es": {
+    "novos_valores": 16,
+    "novos_contratos": 3,
+    "novas_noticias": 0,
+    "oportunidades_abertas": 10
+   },
+   "ms": {
+    "novos_valores": 2,
+    "novos_contratos": 23,
+    "novas_noticias": 2,
+    "oportunidades_abertas": 17
+   },
+   "am": {
+    "novos_valores": 6,
+    "novos_contratos": 1,
+    "novas_noticias": 2,
+    "oportunidades_abertas": 6
+   }
+  }
+ },
+ {
   "data": "2026-12-15T22:30:14-03:00",
   "tipo": "CNES (mensal)",
   "status": "Concluída",
